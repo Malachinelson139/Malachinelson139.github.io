@@ -1,0 +1,2515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Malachi Nelson — Engineering Portfolio</title>
+  <meta name="description" content="Mechanical engineering student at Florida A&M University, Class of 2028. NASA IZEA researcher, Medtronic intern, and 1st-place Eli Lilly hackathon winner — zero-emission innovation, bioplastics research, and human-centered design.">
+  <meta name="author" content="Malachi Nelson">
+  <meta name="theme-color" content="#141413">
+  <link rel="canonical" href="https://malachionelson.com/">
+
+  <!-- Open Graph (LinkedIn, iMessage, Slack, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Malachi Nelson">
+  <meta property="og:url" content="https://malachionelson.com/">
+  <meta property="og:title" content="Malachi Nelson — Mechanical Engineering Portfolio">
+  <meta property="og:description" content="Mechanical engineering student at Florida A&M University, Class of 2028. NASA IZEA researcher, Medtronic intern, and 1st-place Eli Lilly hackathon winner — zero-emission innovation, bioplastics research, and human-centered design.">
+  <meta property="og:image" content="https://malachionelson.com/og-image.jpg">
+  <meta property="og:image:secure_url" content="https://malachionelson.com/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Malachi Nelson — Mechanical Engineering Portfolio, Florida A&amp;M University">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Malachi Nelson — Mechanical Engineering Portfolio">
+  <meta name="twitter:description" content="Mechanical engineering student at Florida A&M University, Class of 2028. NASA IZEA researcher, Medtronic intern, and 1st-place Eli Lilly hackathon winner — zero-emission innovation, bioplastics research, and human-centered design.">
+  <meta name="twitter:image" content="https://malachionelson.com/og-image.jpg">
+  <meta name="twitter:image:alt" content="Malachi Nelson — Mechanical Engineering Portfolio">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23141413'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='28' fill='%23F7F4EC'>MN</text></svg>">
+<style>
+/* ═══════════════════════════════════════
+   ROOT & RESET
+═══════════════════════════════════════ */
+:root{
+  --ink:#141413;
+  --ink-muted:#42403B;
+  --pencil:#6B675E;
+  --newsprint:#F7F4EC;
+  --newsprint-alt:#F0ECE0;
+  --newsprint-dark:#E7E1D2;
+  --rule:#CEC6B4;
+  --rule-dark:#141413;
+  --accent:#C17900;
+  --col-gap:24px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;scroll-padding-top:0;}
+body{
+  font-family:'Source Serif 4',Georgia,serif;
+  background:var(--newsprint);
+  color:var(--ink);
+  line-height:1.65;
+  overflow-x:hidden;
+}
+/* Paper texture */
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(rgba(20,20,19,0.028) 1px,transparent 1px);
+  background-size:18px 18px;
+}
+/* ═══════════════════════════════════════
+   TYPOGRAPHY SCALE
+═══════════════════════════════════════ */
+.font-masthead{font-family:'Playfair Display',Georgia,serif;}
+.font-sans{font-family:'Inter',system-ui,sans-serif;}
+.kicker{
+  font-family:'Inter',sans-serif;
+  font-size:0.68rem;
+  font-weight:600;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--pencil);
+}
+.deck{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-size:1rem;
+  font-style:italic;
+  color:var(--ink-muted);
+  line-height:1.5;
+}
+/* ═══════════════════════════════════════
+   RULES & BORDERS
+═══════════════════════════════════════ */
+.rule-t{border-top:1px solid var(--rule-dark);}
+.rule-b{border-bottom:1px solid var(--rule-dark);}
+.rule-thin-t{border-top:1px solid var(--rule);}
+.rule-thin-b{border-bottom:1px solid var(--rule);}
+.double-rule-t{border-top:4px double var(--rule-dark);}
+.double-rule-b{border-bottom:4px double var(--rule-dark);}
+.double-rule-y{border-top:4px double var(--rule-dark);border-bottom:4px double var(--rule-dark);}
+/* ═══════════════════════════════════════
+   CHROME: EDITION BAR
+═══════════════════════════════════════ */
+.edition-bar{
+  background:var(--ink);
+  color:var(--newsprint);
+  font-family:'Inter',sans-serif;
+  font-size:0.65rem;
+  font-weight:500;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  text-align:center;
+  padding:6px 20px;
+}
+/* ═══════════════════════════════════════
+   CHROME: MASTHEAD
+═══════════════════════════════════════ */
+.masthead-wrap{
+  background:var(--newsprint);
+  padding:0 clamp(16px,4vw,56px);
+  position:relative;
+  z-index:10;
+}
+.masthead-meta{
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+  padding:10px 0;
+  gap:8px;
+}
+.masthead-meta-left{
+  font-family:'Inter',sans-serif;
+  font-size:0.65rem;
+  font-weight:600;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--ink-muted);
+}
+.masthead-meta-center{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-size:0.8rem;
+  font-style:italic;
+  color:var(--pencil);
+  text-align:center;
+}
+.masthead-meta-right{
+  font-family:'Inter',sans-serif;
+  font-size:0.65rem;
+  font-weight:600;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--ink-muted);
+  text-align:right;
+}
+.masthead-name{
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:900;
+  font-size:clamp(2.4rem,7vw,5rem);
+  line-height:1;
+  letter-spacing:-0.02em;
+  text-align:center;
+  padding:12px 0 8px;
+  color:var(--ink);
+}
+.masthead-slogan{
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+  padding:8px 0;
+  gap:16px;
+}
+.masthead-slogan-left{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--ink);
+}
+.masthead-slogan-center{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-size:0.75rem;
+  font-style:italic;
+  color:var(--ink-muted);
+  text-align:center;
+  white-space:nowrap;
+}
+.masthead-slogan-right{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--ink);
+  text-align:right;
+}
+/* ═══════════════════════════════════════
+   CHROME: NAV TABS
+═══════════════════════════════════════ */
+.nav-tabs{
+  background:var(--newsprint);
+  padding:0 clamp(16px,4vw,56px);
+  position:sticky;
+  top:0;
+  z-index:100;
+  backdrop-filter:blur(4px);
+}
+.nav-tabs-inner{
+  display:flex;
+  gap:0;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.nav-tabs-inner::-webkit-scrollbar{display:none;}
+.tab-btn{
+  font-family:'Inter',sans-serif;
+  font-size:0.75rem;
+  font-weight:600;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  padding:14px 22px;
+  background:transparent;
+  border:none;
+  border-right:1px solid var(--rule);
+  color:var(--ink-muted);
+  cursor:pointer;
+  white-space:nowrap;
+  transition:color 0.15s;
+  position:relative;
+}
+.tab-btn::after{
+  content:'';
+  position:absolute;
+  bottom:0;left:0;right:0;
+  height:3px;
+  background:var(--accent);
+  transform:scaleX(0);
+  transition:transform 0.2s ease;
+}
+.tab-btn:first-child{border-left:1px solid var(--rule);}
+.tab-btn:hover{color:var(--ink);}
+.tab-btn:hover::after{transform:scaleX(1);}
+.tab-btn.active{
+  background:transparent;
+  color:var(--ink);
+  font-weight:700;
+}
+.tab-btn.active::after{transform:scaleX(1);}
+/* ═══════════════════════════════════════
+   CHROME: BULLETIN BAR
+═══════════════════════════════════════ */
+.bulletin{
+  background:var(--newsprint-alt);
+  border-top:2px solid var(--ink);
+  border-bottom:1px solid var(--rule);
+  padding:8px clamp(16px,4vw,56px);
+  display:flex;
+  align-items:center;
+  gap:0;
+  font-family:'Inter',sans-serif;
+  font-size:0.65rem;
+}
+.bulletin-label{
+  font-weight:800;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--ink);
+  white-space:nowrap;
+  padding-right:16px;
+  margin-right:16px;
+  border-right:2px solid var(--ink);
+  flex-shrink:0;
+}
+.bulletin-items{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 20px;
+  flex:1;
+}
+.bulletin-item{
+  color:var(--ink-muted);
+  white-space:nowrap;
+}
+.bulletin-item strong{
+  color:var(--ink);
+  font-weight:700;
+}
+.bulletin-desk{
+  font-style:italic;
+  color:var(--pencil);
+  white-space:nowrap;
+  padding-left:16px;
+  border-left:1px solid var(--rule);
+  flex-shrink:0;
+}
+/* ═══════════════════════════════════════
+   TAB PANES
+═══════════════════════════════════════ */
+.tab-pane{display:none;}
+.tab-pane.active{display:block;}
+/* ═══════════════════════════════════════
+   SECTION WRAPPER
+═══════════════════════════════════════ */
+.section-wrap{
+  max-width:1280px;
+  margin:0 auto;
+  padding:0 clamp(16px,4vw,56px);
+}
+/* ═══════════════════════════════════════
+   SECTION FRONT HEADER
+═══════════════════════════════════════ */
+.section-front{
+  padding:32px 0 20px;
+}
+.section-front-label{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:10px;
+}
+.section-front-label .kicker{color:var(--accent);}
+.section-num{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.1rem;
+  font-weight:700;
+  color:var(--accent);
+  opacity:0.6;
+}
+.section-headline{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(1.8rem,3.5vw,2.6rem);
+  font-weight:900;
+  line-height:1.1;
+  color:var(--ink);
+  margin-bottom:6px;
+}
+.section-deck{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-size:1rem;
+  font-style:italic;
+  color:var(--ink-muted);
+  max-width:640px;
+  margin-bottom:0;
+}
+/* ═══════════════════════════════════════
+   ARTICLE CARDS — alternating layout
+═══════════════════════════════════════ */
+.article-card{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  border-top:2px solid var(--ink);
+  margin-top:0;
+  min-height:360px;
+  transition:box-shadow 0.2s ease;
+}
+.article-card:hover{
+  box-shadow:0 4px 24px rgba(20,20,19,0.10);
+}
+.article-card.flip{
+  direction:rtl;
+}
+.article-card.flip > *{direction:ltr;}
+.card-visual{
+  position:relative;
+  overflow:hidden;
+  background:var(--newsprint-dark);
+  border-right:1px solid var(--rule);
+}
+.article-card.flip .card-visual{
+  border-right:none;
+  border-left:1px solid var(--rule);
+}
+.card-visual img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  cursor:pointer;
+  transition:opacity 0.2s;
+}
+.card-visual img:hover{opacity:0.9;}
+.card-visual-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  grid-template-rows:1fr 1fr;
+  height:100%;
+}
+.card-visual-grid img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border:1px solid var(--newsprint);
+}
+.card-caption{
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  background:rgba(247,244,236,0.92);
+  border-top:1px solid var(--rule);
+  padding:5px 10px;
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-style:italic;
+  color:var(--pencil);
+  line-height:1.4;
+}
+.card-body{
+  padding:28px 32px 24px;
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  background:var(--newsprint);
+}
+.card-kicker{
+  font-family:'Inter',sans-serif;
+  font-size:0.63rem;
+  font-weight:700;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:8px;
+}
+.card-headline{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(1.2rem,2vw,1.6rem);
+  font-weight:900;
+  line-height:1.15;
+  color:var(--ink);
+  margin-bottom:8px;
+}
+.card-badge{
+  display:inline-block;
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:800;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  background:var(--ink);
+  color:var(--newsprint);
+  padding:3px 9px;
+  margin-bottom:14px;
+  border-radius:0;
+}
+.card-rule{
+  border:none;
+  border-top:1px solid var(--rule);
+  margin:14px 0;
+}
+.card-body p{
+  font-size:0.88rem;
+  color:var(--ink-muted);
+  line-height:1.72;
+  margin-bottom:10px;
+}
+.card-body p strong{
+  font-family:'Inter',sans-serif;
+  font-size:0.63rem;
+  font-weight:700;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--ink);
+  display:block;
+  margin-bottom:3px;
+}
+.card-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  margin:10px 0 14px;
+}
+.tag{
+  font-family:'Inter',sans-serif;
+  font-size:0.58rem;
+  font-weight:600;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  border:1px solid var(--rule-dark);
+  padding:3px 8px;
+  color:var(--ink);
+  background:transparent;
+}
+.card-footer{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+  padding-top:14px;
+  border-top:1px solid var(--rule);
+  margin-top:auto;
+}
+.card-byline{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:500;
+  letter-spacing:0.06em;
+  color:var(--pencil);
+  font-style:italic;
+}
+.btn-primary{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  background:var(--ink);
+  color:var(--newsprint);
+  padding:7px 14px;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+  display:inline-block;
+  transition:opacity 0.15s;
+}
+.btn-primary:hover{opacity:0.82;}
+.btn-secondary{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  background:transparent;
+  color:var(--ink);
+  padding:6px 12px;
+  text-decoration:none;
+  border:1px solid var(--ink);
+  cursor:pointer;
+  display:inline-block;
+  transition:background 0.15s, color 0.15s;
+}
+.btn-secondary:hover{background:var(--ink);color:var(--newsprint);}
+.btn-group{display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
+/* ═══════════════════════════════════════
+   FRONT PAGE SPECIFIC
+═══════════════════════════════════════ */
+.front-layout{
+  display:grid;
+  grid-template-columns:3fr 2fr;
+  border-top:2px solid var(--ink);
+  min-height:70vh;
+}
+.front-lead{
+  border-right:1px solid var(--rule);
+  position:relative;
+  overflow:hidden;
+}
+.front-lead-img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center top;
+  display:block;
+  min-height:420px;
+}
+.front-lead-caption{
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  background:rgba(247,244,236,0.93);
+  border-top:1px solid var(--rule);
+  padding:7px 14px;
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-style:italic;
+  color:var(--pencil);
+}
+.front-right{
+  display:flex;
+  flex-direction:column;
+}
+.front-article{
+  padding:24px 28px;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.front-headline{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(1.5rem,3vw,2.2rem);
+  font-weight:900;
+  line-height:1.1;
+  color:var(--ink);
+  margin:8px 0 10px;
+}
+.front-dropcap p:first-child::first-letter{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:4.2rem;
+  font-weight:900;
+  line-height:0.78;
+  float:left;
+  margin:4px 8px 0 0;
+  color:var(--ink);
+}
+.front-body p{
+  font-size:0.9rem;
+  color:var(--ink-muted);
+  line-height:1.75;
+  margin-bottom:10px;
+}
+.front-highlights{
+  border-top:2px solid var(--ink);
+}
+.highlight-item{
+  padding:14px 28px;
+  border-bottom:1px solid var(--rule);
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:12px;
+  align-items:start;
+}
+.highlight-num{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.6rem;
+  font-weight:900;
+  color:var(--accent);
+  opacity:0.5;
+  line-height:1;
+  margin-top:2px;
+}
+.highlight-text{
+  font-size:0.8rem;
+}
+.highlight-text strong{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--ink);
+  display:block;
+  margin-bottom:2px;
+}
+.highlight-text span{color:var(--ink-muted);}
+.front-jumpnav{
+  padding:16px 28px;
+  border-top:2px solid var(--ink);
+  display:flex;
+  flex-direction:column;
+  gap:0;
+}
+.jump-link{
+  font-family:'Inter',sans-serif;
+  font-size:0.63rem;
+  font-weight:600;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--ink);
+  text-decoration:none;
+  padding:7px 0;
+  border-bottom:1px solid var(--rule);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+  background:none;
+  border-left:none;
+  border-right:none;
+  border-top:none;
+  width:100%;
+  text-align:left;
+  transition:background 0.12s;
+}
+.jump-link:last-child{border-bottom:none;}
+.jump-link:hover{background:var(--newsprint-alt);padding-left:6px;}
+.jump-arrow{opacity:0.4;}
+/* ═══════════════════════════════════════
+   ABOUT TAB
+═══════════════════════════════════════ */
+.about-layout{
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:0;
+  border-top:2px solid var(--ink);
+  margin-top:0;
+}
+.about-left{
+  padding:32px 28px;
+  border-right:2px solid var(--ink);
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+.about-headshot{
+  width:100%;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  object-position:top;
+  display:block;
+  border:1px solid var(--rule-dark);
+}
+.about-nameplate{
+  border-top:2px solid var(--ink);
+  padding-top:14px;
+}
+.about-nameplate h2{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.5rem;
+  font-weight:900;
+  line-height:1.1;
+  color:var(--ink);
+  margin-bottom:4px;
+}
+.about-nameplate p{
+  font-family:'Inter',sans-serif;
+  font-size:0.65rem;
+  font-weight:500;
+  letter-spacing:0.08em;
+  color:var(--pencil);
+  text-transform:uppercase;
+  margin-bottom:3px;
+}
+.about-contact a{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-family:'Inter',sans-serif;
+  font-size:0.68rem;
+  color:var(--ink);
+  text-decoration:none;
+  padding:5px 0;
+  border-bottom:1px solid var(--rule);
+}
+.about-contact a:hover{color:var(--accent);}
+.about-right{
+  padding:32px 36px;
+}
+.about-bio{margin-bottom:28px;}
+.about-bio h3{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.1rem;
+  font-weight:700;
+  color:var(--ink);
+  margin-bottom:12px;
+  padding-bottom:6px;
+  border-bottom:1px solid var(--rule-dark);
+}
+.about-dropcap p:first-of-type::first-letter{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:3.8rem;
+  font-weight:900;
+  line-height:0.78;
+  float:left;
+  margin:4px 8px 0 0;
+  color:var(--ink);
+}
+.about-bio p{
+  font-size:0.88rem;
+  color:var(--ink-muted);
+  line-height:1.78;
+  margin-bottom:12px;
+}
+.timeline{display:flex;flex-direction:column;gap:0;}
+.timeline-item{
+  padding:14px 0 14px 20px;
+  border-left:2px solid var(--ink);
+  margin-left:4px;
+  position:relative;
+}
+.timeline-item::before{
+  content:'';
+  position:absolute;
+  left:-5px;
+  top:18px;
+  width:8px;
+  height:8px;
+  background:var(--ink);
+  border-radius:50%;
+}
+.timeline-role{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:0.95rem;
+  font-weight:700;
+  color:var(--ink);
+  margin-bottom:2px;
+}
+.timeline-org{
+  font-family:'Inter',sans-serif;
+  font-size:0.63rem;
+  font-weight:600;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:4px;
+}
+.timeline-date{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  color:var(--pencil);
+  font-style:italic;
+  margin-bottom:5px;
+}
+.timeline-desc{
+  font-size:0.82rem;
+  color:var(--ink-muted);
+  line-height:1.65;
+}
+.skills-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  margin-top:10px;
+}
+.skill-group{margin-bottom:16px;}
+.skill-group-label{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--pencil);
+  margin-bottom:7px;
+  display:block;
+}
+/* ═══════════════════════════════════════
+   CONTACT FORM
+═══════════════════════════════════════ */
+.telegraph-desk{
+  margin-top:32px;
+  border-top:2px solid var(--ink);
+  padding-top:24px;
+}
+.telegraph-desk h3{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.3rem;
+  font-weight:900;
+  color:var(--ink);
+  margin-bottom:4px;
+}
+.telegraph-desk .deck{margin-bottom:20px;}
+.form-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-bottom:12px;
+}
+.form-group{display:flex;flex-direction:column;gap:4px;}
+.form-group label{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--ink-muted);
+}
+.form-group input,
+.form-group textarea{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-size:0.88rem;
+  color:var(--ink);
+  background:transparent;
+  border:1px solid var(--rule-dark);
+  padding:9px 11px;
+  outline:none;
+  resize:vertical;
+  transition:border-color 0.15s;
+}
+.form-group input:focus,
+.form-group textarea:focus{border-color:var(--accent);}
+.form-full{margin-bottom:12px;}
+/* ═══════════════════════════════════════
+   RESEARCH TAB — dual poster
+═══════════════════════════════════════ */
+.research-visual{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  height:100%;
+  gap:0;
+}
+.research-visual img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-right:1px solid var(--rule);
+  cursor:pointer;
+  transition:opacity 0.2s;
+}
+.research-visual img:hover{opacity:0.9;}
+/* ═══════════════════════════════════════
+   SCROLL REVEAL
+═══════════════════════════════════════ */
+.reveal{
+  opacity:0;
+  transform:translateY(18px);
+  transition:opacity 0.45s ease, transform 0.45s ease;
+}
+.reveal.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+/* ═══════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════ */
+.site-footer{
+  background:var(--ink);
+  color:var(--newsprint);
+  padding:28px clamp(16px,4vw,56px) 20px;
+  margin-top:0;
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:center;
+  gap:16px;
+}
+.footer-name{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:0.95rem;
+  font-weight:700;
+}
+.footer-sub{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:400;
+  letter-spacing:0.08em;
+  color:rgba(247,244,236,0.5);
+  margin-top:3px;
+}
+.footer-right{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  color:rgba(247,244,236,0.5);
+  text-align:right;
+  letter-spacing:0.06em;
+}
+/* ═══════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════ */
+@media(max-width:860px){
+  .front-layout{grid-template-columns:1fr;}
+  .front-highlights{display:none;}
+  .article-card{grid-template-columns:1fr;}
+  .article-card.flip{direction:ltr;}
+  .card-visual{min-height:240px;border-right:none;border-bottom:1px solid var(--rule);}
+  .about-layout{grid-template-columns:1fr;}
+  .about-left{border-right:none;border-bottom:2px solid var(--ink);}
+  .research-visual{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .masthead-slogan{grid-template-columns:1fr;gap:4px;text-align:center;}
+  .masthead-slogan-left,.masthead-slogan-right{text-align:center;}
+}
+@media(max-width:560px){
+  .masthead-meta{grid-template-columns:1fr;text-align:center;gap:4px;}
+  .masthead-meta-left,.masthead-meta-right{text-align:center;}
+  .front-jumpnav{display:none;}
+  .bulletin-items{display:none;}
+}
+
+/* ═══════════════════════════════════════
+   MOBILE NAV DRAWER
+═══════════════════════════════════════ */
+.mobile-nav-toggle{
+  display:none;
+  font-family:'Inter',sans-serif;
+  font-size:0.7rem;
+  font-weight:700;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  background:var(--ink);
+  color:var(--newsprint);
+  border:none;
+  padding:12px 20px;
+  cursor:pointer;
+  width:100%;
+  text-align:left;
+  display:none;
+  align-items:center;
+  gap:10px;
+}
+.mobile-nav-toggle .hamburger{font-size:1.1rem;}
+.mobile-nav-drawer{
+  display:none;
+  flex-direction:column;
+  background:var(--newsprint-alt);
+  border-top:2px solid var(--ink);
+  border-bottom:2px solid var(--ink);
+}
+.mobile-nav-drawer.open{display:flex;}
+.mobile-nav-drawer .tab-btn{
+  border-right:none;
+  border-left:none;
+  border-bottom:1px solid var(--rule);
+  text-align:left;
+  padding:14px 20px;
+  font-size:0.8rem;
+}
+.mobile-nav-drawer .tab-btn::after{display:none;}
+.mobile-nav-drawer .tab-btn.active{background:var(--ink);color:var(--newsprint);}
+/* ═══════════════════════════════════════
+   UPGRADE 2: SECTION ACCENT LEFT BORDER
+═══════════════════════════════════════ */
+.section-front{
+  border-left:5px solid var(--accent);
+  padding-left:20px;
+}
+/* ═══════════════════════════════════════
+   UPGRADE 9: TAG CHIPS — enhanced
+═══════════════════════════════════════ */
+.tag{
+  font-family:'Inter',sans-serif;
+  font-size:0.58rem;
+  font-weight:600;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  border:1.5px solid var(--ink);
+  padding:4px 10px;
+  color:var(--ink);
+  background:transparent;
+  border-radius:2px;
+  transition:background 0.15s, color 0.15s;
+  display:inline-block;
+}
+.tag:hover{background:var(--ink);color:var(--newsprint);}
+.card-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin:12px 0 16px;
+}
+/* ═══════════════════════════════════════
+   UPGRADE 1: CINEMATIC HERO
+═══════════════════════════════════════ */
+.hero-wrap{
+  position:relative;
+  min-height:92vh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  border-top:3px solid var(--ink);
+  overflow:hidden;
+}
+.hero-photo-col{
+  position:relative;
+  overflow:hidden;
+  background:var(--newsprint-dark);
+  border-left:1px solid var(--rule);
+  order:2;
+}
+.hero-photo-col img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center top;
+  display:block;
+}
+.hero-content-col{
+  order:1;
+  padding:48px 44px 48px 0;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  border-right:1px solid var(--rule);
+}
+.hero-eyebrow{
+  font-family:'Inter',sans-serif;
+  font-size:0.68rem;
+  font-weight:700;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:14px;
+}
+.hero-headline{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(2rem,4.5vw,3.4rem);
+  font-weight:900;
+  line-height:1.08;
+  color:var(--ink);
+  margin-bottom:18px;
+}
+.hero-subhead{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-size:1.05rem;
+  font-style:italic;
+  color:var(--ink-muted);
+  line-height:1.6;
+  margin-bottom:28px;
+  max-width:460px;
+}
+/* ═══════════════════════════════════════
+   UPGRADE 3: STATS ROW
+═══════════════════════════════════════ */
+.stats-row{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-top:3px solid var(--ink);
+  border-bottom:1px solid var(--rule);
+  background:var(--newsprint-alt);
+}
+.stat-cell{
+  padding:20px 24px;
+  border-right:1px solid var(--rule);
+  text-align:center;
+}
+.stat-cell:last-child{border-right:none;}
+.stat-num{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:2.4rem;
+  font-weight:900;
+  color:var(--accent);
+  line-height:1;
+  display:block;
+  margin-bottom:4px;
+}
+.stat-label{
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--ink-muted);
+}
+/* ═══════════════════════════════════════
+   UPGRADE 5: FEATURED LEAD CARD
+═══════════════════════════════════════ */
+.lead-card{
+  border-top:3px solid var(--ink);
+  margin-bottom:0;
+}
+.lead-card-img-wrap{
+  position:relative;
+  width:100%;
+  height:340px;
+  overflow:hidden;
+  background:var(--newsprint-dark);
+  border-bottom:1px solid var(--rule);
+}
+.lead-card-img-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  cursor:pointer;
+  transition:transform 0.4s ease;
+}
+.lead-card-img-wrap:hover img{transform:scale(1.02);}
+.lead-card-body{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  min-height:200px;
+  border-bottom:2px solid var(--ink);
+}
+.lead-card-text{
+  padding:28px 36px 28px 0;
+  border-right:1px solid var(--rule);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.lead-card-meta{
+  padding:28px 0 28px 36px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.lead-card-headline{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(1.5rem,2.5vw,2rem);
+  font-weight:900;
+  line-height:1.1;
+  color:var(--ink);
+  margin:8px 0 14px;
+}
+.lead-card-desc{
+  font-size:0.9rem;
+  color:var(--ink-muted);
+  line-height:1.72;
+  margin-bottom:10px;
+}
+.lead-card-desc strong{
+  font-family:'Inter',sans-serif;
+  font-size:0.63rem;
+  font-weight:700;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--ink);
+  display:block;
+  margin-bottom:3px;
+}
+@media(max-width:860px){
+  .hero-wrap{grid-template-columns:1fr;min-height:auto;}
+  .hero-photo-col{order:1;min-height:55vw;border-left:none;}
+  .hero-content-col{order:2;padding:32px 20px;border-right:none;}
+  .stats-row{grid-template-columns:1fr 1fr;}
+  .stat-cell:nth-child(2){border-right:none;}
+  .lead-card-body{grid-template-columns:1fr;}
+  .lead-card-text{border-right:none;padding:24px 0;border-bottom:1px solid var(--rule);}
+  .lead-card-meta{padding:24px 0;}
+  .mobile-nav-toggle{display:flex;}
+  .nav-tabs-inner{display:none;}
+}
+@media(max-width:560px){
+  .stats-row{grid-template-columns:1fr 1fr;}
+  .stat-num{font-size:1.8rem;}
+}
+
+
+/* ═══════════════════════════════════════
+   FEATURED LEAD CARD — first card per section
+═══════════════════════════════════════ */
+.article-card.featured-lead{
+  border-top:4px solid var(--accent);
+  position:relative;
+}
+.article-card.featured-lead::before{
+  content:'LEAD STORY';
+  position:absolute;
+  top:0; left:0;
+  font-family:'Inter',sans-serif;
+  font-size:0.52rem;
+  font-weight:800;
+  letter-spacing:0.18em;
+  background:var(--accent);
+  color:#fff;
+  padding:3px 10px;
+  z-index:2;
+}
+.article-card.featured-lead .card-visual{min-height:360px;}
+.article-card.featured-lead .card-headline{
+  font-size:clamp(1.4rem,2.5vw,1.9rem);
+}
+/* Hover: left border slide-in accent */
+.article-card{
+  position:relative;
+  overflow:hidden;
+}
+.article-card::before{
+  content:'';
+  position:absolute;
+  top:0; left:0; bottom:0;
+  width:4px;
+  background:var(--accent);
+  transform:scaleY(0);
+  transform-origin:top;
+  transition:transform 0.25s ease;
+  z-index:1;
+}
+.article-card.featured-lead::before{
+  content:'LEAD STORY';
+  width:auto;
+  transform:none;
+  font-size:0.52rem;
+  height:auto;
+}
+.article-card:hover::before{transform:scaleY(1);}
+.article-card.featured-lead:hover::before{transform:none;}
+
+
+
+/* IMAGE CLARITY */
+img{
+  image-rendering:-webkit-optimize-contrast;
+  image-rendering:crisp-edges;
+  -ms-interpolation-mode:bicubic;
+}
+.card-visual img, .hero-photo{
+  image-rendering:auto;
+}
+
+/* ══════════════════════════════════════════════════════
+   CRITIQUE FIXES — 10 upgrades (Dec 2026 revision)
+   ═══════════════════════════════════════════════════ */
+
+/* FIX 1 ─ Reduce masthead / header real estate */
+header.masthead-bar{
+  padding:6px 0 !important;          /* was ~12px */
+}
+.mast-title{
+  font-size:clamp(1.6rem,3vw,2.2rem) !important;  /* tighter */
+  letter-spacing:0.08em !important;
+}
+.edition-line{
+  font-size:0.52rem !important;
+}
+
+/* FIX 2 ─ Breathing room / whitespace between cards */
+.article-card{
+  margin-bottom:52px !important;
+}
+.article-card + .article-card{
+  padding-top:40px;
+  border-top:1px solid var(--newsprint-dark);
+}
+
+/* FIX 3 ─ Subtle per-tab visual identity via left-edge colour strip */
+#tab-community   .section-rule{ border-left-color:#2C5F2E; }
+#tab-projects    .section-rule{ border-left-color:#C17900; }
+#tab-competitions .section-rule{ border-left-color:#1B3A6B; }
+#tab-research    .section-rule{ border-left-color:#5C3D99; }
+#tab-about       .section-rule{ border-left-color:#333; }
+
+/* subtle tab-panel top accent lines */
+#tab-community{ border-top:3px solid #2C5F2E; }
+#tab-projects  { border-top:3px solid #C17900; }
+#tab-competitions{ border-top:3px solid #1B3A6B; }
+#tab-research  { border-top:3px solid #5C3D99; }
+#tab-about     { border-top:3px solid #333; }
+
+/* FIX 4 ─ Fix LEAD STORY badge — keep it inside the card */
+.article-card.featured-lead{
+  overflow:hidden !important;
+  position:relative !important;
+}
+.article-card.featured-lead::before{
+  content:'LEAD STORY' !important;
+  position:absolute !important;
+  top:0 !important;
+  left:0 !important;
+  background:var(--accent) !important;
+  color:#fff !important;
+  font-family:'Inter',sans-serif !important;
+  font-size:0.52rem !important;
+  font-weight:800 !important;
+  letter-spacing:0.18em !important;
+  padding:5px 14px !important;
+  z-index:3 !important;
+  pointer-events:none !important;
+}
+
+/* FIX 5 ─ Floating "Get in Touch" button */
+.float-cta{
+  position:fixed;
+  bottom:32px;
+  right:28px;
+  z-index:9999;
+  background:var(--accent);
+  color:#fff;
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:800;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  padding:14px 22px;
+  border:none;
+  cursor:pointer;
+  box-shadow:0 6px 24px rgba(193,121,0,0.45);
+  transition:transform 0.18s ease, box-shadow 0.18s ease;
+  text-decoration:none;
+  display:inline-block;
+}
+.float-cta:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 32px rgba(193,121,0,0.55);
+}
+
+/* FIX 6 ─ Mobile font sizing — kicker & small text legible on phones */
+@media(max-width:600px){
+  .kicker{font-size:0.65rem !important;}
+  .section-num{font-size:1.2rem !important;}
+  .article-card h3{font-size:1.3rem !important;}
+  .byline-block{font-size:0.62rem !important;}
+  .tag-chip{font-size:0.58rem !important; padding:4px 10px !important;}
+  .hero-headline{font-size:2.4rem !important;}
+  .hero-deck{font-size:0.9rem !important;}
+}
+
+/* FIX 7 ─ Make bulletin bar sticky at top while scrolling */
+.tab-nav-wrap{
+  position:sticky !important;
+  top:0 !important;
+  z-index:800 !important;
+  background:var(--newsprint) !important;
+  border-bottom:2px solid var(--rule-dark) !important;
+  box-shadow:0 2px 8px rgba(20,20,19,0.08) !important;
+}
+
+/* FIX 8 ─ Premium hover states on cards */
+.article-card{
+  transition:transform 0.22s ease, box-shadow 0.22s ease !important;
+}
+.article-card:hover{
+  transform:translateY(-4px) !important;
+  box-shadow:0 12px 40px rgba(20,20,19,0.12) !important;
+}
+.article-card .card-img img,
+.article-card img{
+  transition:transform 0.4s ease !important;
+  overflow:hidden !important;
+}
+.article-card:hover .card-img img,
+.article-card:hover img{
+  transform:scale(1.04) !important;
+}
+.article-card:hover h3{
+  color:var(--accent) !important;
+  transition:color 0.2s ease !important;
+}
+
+/* FIX 9 ─ Scroll progress indicator */
+#scroll-progress{
+  position:fixed;
+  top:0;left:0;
+  height:3px;
+  background:var(--accent);
+  width:0%;
+  z-index:9998;
+  transition:width 0.1s linear;
+}
+
+/* FIX 10 ─ Stronger footer */
+footer,.site-footer{
+  background:var(--ink) !important;
+  color:var(--newsprint) !important;
+  padding:52px 72px 32px !important;
+  border-top:4px solid var(--accent) !important;
+  font-family:'Inter',sans-serif !important;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:40px;
+  margin-bottom:40px;
+  padding-bottom:40px;
+  border-bottom:1px solid rgba(247,244,236,0.15);
+}
+.footer-col-title{
+  font-size:0.55rem;
+  font-weight:800;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:16px;
+}
+.footer-links a{
+  display:block;
+  color:rgba(247,244,236,0.65);
+  text-decoration:none;
+  font-size:0.8rem;
+  margin-bottom:8px;
+  transition:color 0.15s;
+}
+.footer-links a:hover{ color:#fff; }
+.footer-bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:0.6rem;
+  color:rgba(247,244,236,0.4);
+  letter-spacing:0.08em;
+}
+@media(max-width:768px){
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  footer,.site-footer{padding:40px 24px 24px !important;}
+  .footer-bottom{flex-direction:column;gap:8px;text-align:center;}
+}
+@media(max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+}
+
+
+/* Concept 3 hero mobile */
+@media(max-width:768px){
+  .concept3-hero > div:nth-child(4) {
+    padding:0 24px !important;
+    max-width:100% !important;
+  }
+  .concept3-hero h1{
+    font-size:2.4rem !important;
+  }
+  .concept3-hero > div:last-child{
+    padding:8px 16px !important;
+    flex-wrap:wrap;
+  }
+}
+
+/* Stacked card — image above text */
+.article-card.stacked{
+  display:block !important;
+  direction:ltr !important;
+}
+.article-card.stacked .card-visual{
+  width:100% !important;
+  max-height:500px;
+  overflow:hidden;
+}
+.article-card.stacked .card-visual img{
+  width:100%;
+  height:auto;
+  object-fit:cover;
+  max-height:500px;
+}
+.article-card.stacked .card-body{
+  width:100% !important;
+  padding:28px 0 !important;
+}
+
+
+/* View App button */
+.view-app-btn{
+  display:inline-block;
+  font-family:'Inter',sans-serif;
+  font-size:0.6rem;
+  font-weight:800;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  background:var(--accent);
+  color:#fff !important;
+  padding:13px 30px;
+  text-decoration:none;
+  transition:transform 0.18s ease, box-shadow 0.18s ease;
+}
+.view-app-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 22px rgba(193,121,0,0.45);
+}
+
+@media(max-width:768px){
+  .concept3-hero{ min-height:max(460px, calc(100vh - 260px)) !important; }
+}
+
+/* ════════ LAYOUT CORRECTIONS ════════ */
+
+/* LEAD STORY badge: an abspos child of a grid container gets stretched to the
+   grid area in Chrome, so pin it to content size. */
+.article-card.featured-lead::before{
+  width:max-content !important;
+  height:max-content !important;
+  align-self:start !important;
+  justify-self:start !important;
+  bottom:auto !important;
+  right:auto !important;
+  line-height:1.6 !important;
+  padding:5px 14px !important;
+}
+
+/* Stacked cards: image above text, both held in the reading column.
+   contain (not cover) so CAD drawings and screenshots aren't cropped. */
+.article-card.stacked{
+  display:block !important;
+  direction:ltr !important;
+}
+.article-card.stacked .card-visual{
+  width:auto !important;
+  max-width:1280px;
+  margin:0 auto;
+  border-right:none !important;
+  background:transparent !important;
+  padding:0 clamp(16px,4vw,56px);
+  max-height:none !important;
+  overflow:visible !important;
+}
+.article-card.stacked .card-visual img{
+  width:100% !important;
+  height:auto !important;
+  max-height:560px !important;
+  object-fit:contain !important;
+  display:block;
+  background:var(--newsprint-alt);
+}
+.article-card.stacked .card-visual .card-caption{
+  max-width:100%;
+}
+.article-card.stacked .card-body{
+  max-width:1280px !important;
+  margin:0 auto !important;
+  padding:26px clamp(16px,4vw,56px) 34px !important;
+}
+/* a stacked card is one column, so no image zoom-on-hover crop */
+.article-card.stacked:hover .card-visual img{ transform:none !important; }
+
+/* ════════ MOBILE OVERFLOW FIX ════════ */
+@media(max-width:860px){
+  /* the slogan had white-space:nowrap, forcing the page to ~581px on phones */
+  .masthead-slogan-center{ white-space:normal !important; line-height:1.5; }
+  .masthead-slogan-left,.masthead-slogan-right{ white-space:normal !important; }
+  .masthead-slogan{ padding:6px 0 !important; }
+}
+/* belt-and-braces: nothing should be able to push the page sideways */
+html,body{ max-width:100%; overflow-x:hidden; }
+img,svg,video{ max-width:100%; }
+
+/* stacked-card LEAD STORY chip aligns with the reading column */
+@media(min-width:861px){
+  .article-card.stacked.featured-lead::before{
+    left:clamp(16px,4vw,56px) !important;
+  }
+}
+
+/* ════════ MOBILE HERO READABILITY ════════ */
+@media(max-width:860px){
+  /* the left-to-right vignette does nothing on a narrow screen, so add a
+     vertical scrim; the copy layer is z-index:3 and stays above it */
+  .concept3-hero::after{
+    content:'';
+    position:absolute; inset:0; z-index:2; pointer-events:none;
+    background:linear-gradient(to bottom,
+      rgba(13,13,13,0.88) 0%, rgba(13,13,13,0.62) 38%,
+      rgba(13,13,13,0.72) 70%, rgba(13,13,13,0.93) 100%);
+  }
+  .concept3-hero > img{ object-position:center 16% !important; }
+  .hero-copy{ padding:0 24px !important; max-width:100% !important; }
+  .hero-copy h1{ font-size:2.6rem !important; }
+  .hero-copy p{ font-size:0.92rem !important; max-width:100% !important; }
+  /* keep the floating button clear of the hero copy */
+  .float-cta{ bottom:14px !important; right:14px !important;
+              padding:10px 15px !important; font-size:0.54rem !important; }
+}
+/* the bulletin loses its items under 560px, leaving an empty strip */
+@media(max-width:560px){ .bulletin{ display:none !important; } }
+
+/* ════════ PHOTO STACK (click-through gallery) ════════ */
+.photo-stack{ position:absolute; inset:0; outline:none; }
+.photo-stack:focus-visible{ box-shadow:inset 0 0 0 3px var(--accent); }
+.photo-stack .ps-img{
+  position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block; cursor:pointer;
+  opacity:0; visibility:hidden; transition:opacity .38s ease;
+  max-height:none !important; border:none !important;
+}
+.photo-stack .ps-img.is-active{ opacity:1; visibility:visible; z-index:1; }
+/* the global card hover-zoom would scale every frame at once */
+.article-card:hover .photo-stack .ps-img{ transform:none !important; }
+
+.photo-stack .ps-nav{
+  position:absolute; top:50%; transform:translateY(-50%); z-index:4;
+  width:38px; height:54px; border:none; cursor:pointer; padding:0;
+  background:rgba(20,20,19,0.58); color:#F7F4EC;
+  font-family:Georgia,'Times New Roman',serif; font-size:1.45rem; line-height:1;
+  display:flex; align-items:center; justify-content:center;
+  transition:background .18s ease;
+}
+.photo-stack .ps-nav:hover,
+.photo-stack .ps-nav:focus-visible{ background:var(--accent); outline:none; }
+.photo-stack .ps-prev{ left:0; } .photo-stack .ps-next{ right:0; }
+
+.photo-stack .ps-count{
+  position:absolute; top:10px; right:10px; z-index:4;
+  background:rgba(20,20,19,0.72); color:#F7F4EC;
+  font-family:'Inter',sans-serif; font-size:0.55rem; font-weight:700;
+  letter-spacing:0.14em; padding:4px 9px;
+}
+.photo-stack .ps-dots{
+  position:absolute; left:0; right:0; bottom:44px; z-index:4;
+  display:flex; justify-content:center; gap:7px;
+}
+.photo-stack .ps-dot{
+  width:9px; height:9px; padding:0; cursor:pointer; border-radius:50%;
+  background:rgba(247,244,236,0.35);
+  border:1px solid rgba(247,244,236,0.9);
+  transition:background .18s ease, transform .18s ease;
+}
+.photo-stack .ps-dot:hover{ transform:scale(1.25); }
+.photo-stack .ps-dot.is-active{ background:var(--accent); border-color:var(--accent); }
+.photo-stack .ps-dot:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
+
+@media(max-width:860px){
+  .photo-stack .ps-nav{ width:32px; height:46px; font-size:1.2rem; }
+  .photo-stack .ps-dots{ bottom:40px; }
+}
+@media(prefers-reduced-motion:reduce){
+  .photo-stack .ps-img{ transition:none; }
+}
+/* the active frame sits at z-index:1, so lift the caption above it */
+.card-visual .card-caption{ z-index:5; }
+
+/* ════════ MEANINGFUL CARD BADGES ════════
+   drives the chip text from data-badge instead of a blanket "LEAD STORY" */
+.article-card[data-badge]::before{
+  content:attr(data-badge) !important;
+  position:absolute !important; top:0 !important; left:0 !important;
+  background:var(--accent) !important; color:#fff !important;
+  font-family:'Inter',sans-serif !important;
+  font-size:0.52rem !important; font-weight:800 !important;
+  letter-spacing:0.18em !important; padding:5px 14px !important;
+  width:max-content !important; height:max-content !important;
+  align-self:start !important; justify-self:start !important;
+  bottom:auto !important; right:auto !important;
+  line-height:1.6 !important; z-index:3 !important;
+  transform:none !important; pointer-events:none !important;
+}
+/* a featured card with no badge must not fall back to "LEAD STORY" */
+.article-card.featured-lead:not([data-badge])::before{ content:'' !important; }
+/* featured cards carry a little more typographic weight */
+.article-card.featured-lead .card-headline{ font-size:clamp(1.5rem,2.7vw,2.05rem); }
+
+/* ════════ CARD IMAGE HEIGHT CAP + TEXT SCALE ════════
+   Portrait photos (ratio ~1.3) were driving 1035-1065px rows while the
+   text only needed ~500px, leaving a tall column of dead space.
+   Capping the image height crops it instead of stretching the row. */
+@media(min-width:861px){
+  .article-card:not(.stacked) .card-visual img{
+    max-height:640px;
+    object-fit:cover;
+  }
+  /* aim each crop at the subject rather than the default centre */
+  .article-card:not(.stacked) .card-visual img[data-focus]{
+    object-position:center var(--focus,50%);
+  }
+  /* slightly larger body copy so short cards read comfortably */
+  .article-card .card-body p{ font-size:1.02rem; line-height:1.78; }
+  .article-card .card-headline{ margin-bottom:2px; }
+}
+</style>
+</head>
+<body>
+<div id="scroll-progress"></div>
+
+<!-- EDITION BAR -->
+<div class="edition-bar">
+  ★ Special Broadsheet Edition &nbsp;·&nbsp; Tallahassee &amp; Miramar, Florida &nbsp;·&nbsp; Undergraduate Engineering Portfolio ★
+</div>
+
+<!-- MASTHEAD -->
+<div class="masthead-wrap double-rule-b">
+  <div class="masthead-meta rule-b" style="padding-bottom:8px;">
+    <span class="masthead-meta-left">Florida A&amp;M University</span>
+    <span class="masthead-meta-center">"Advancing mechanical innovation, zero-emission aviation &amp; equity"</span>
+    <span class="masthead-meta-right">Vol. I &nbsp;·&nbsp; No. 1</span>
+  </div>
+  <div class="masthead-name font-masthead">Malachi Nelson</div>
+  <div class="masthead-slogan double-rule-y" style="margin:0;">
+    <span class="masthead-slogan-left">Mechanical Engineering &amp; CAD Design</span>
+    <span class="masthead-slogan-center">Mechanical Engineering · Bioplastics &amp; Sustainable Materials · Zero-Emission Innovation · Florida A&amp;M University</span>
+    <span class="masthead-slogan-right">Circulation: Global · Price: Free Open Access</span>
+  </div>
+</div>
+
+<!-- NAV TABS -->
+<div class="nav-tabs rule-b">
+  <button class="mobile-nav-toggle" id="mobileNavToggle" onclick="toggleMobileNav()">
+    <span class="hamburger">☰</span> <span id="mobileNavLabel">Sections</span>
+  </button>
+  <div class="nav-tabs-inner" id="desktopNav">
+    <button class="tab-btn active" onclick="switchTab('front')">Front Page</button>
+    <button class="tab-btn" onclick="switchTab('community')">Community Service</button>
+    <button class="tab-btn" onclick="switchTab('projects')">Projects</button>
+    <button class="tab-btn" onclick="switchTab('competitions')">Competitions &amp; Case Studies</button>
+    <button class="tab-btn" onclick="switchTab('research')">Research</button>
+    <button class="tab-btn" onclick="switchTab('about')">About Me</button>
+  </div>
+  <div class="mobile-nav-drawer" id="mobileNav">
+    <button class="tab-btn active" onclick="switchTab('front');closeMobileNav()">Front Page</button>
+    <button class="tab-btn" onclick="switchTab('community');closeMobileNav()">Community Service</button>
+    <button class="tab-btn" onclick="switchTab('projects');closeMobileNav()">Projects</button>
+    <button class="tab-btn" onclick="switchTab('competitions');closeMobileNav()">Competitions &amp; Case Studies</button>
+    <button class="tab-btn" onclick="switchTab('research');closeMobileNav()">Research</button>
+    <button class="tab-btn" onclick="switchTab('about');closeMobileNav()">About Me</button>
+  </div>
+</div>
+
+<!-- BULLETIN BAR -->
+<div class="bulletin">
+  <span class="bulletin-label">Editorial Bulletin</span>
+  <div class="bulletin-items">
+    <span class="bulletin-item"><strong>1st Place:</strong> Eli Lilly × FAMU Hackathon</span>
+    <span class="bulletin-item"><strong>NASA Partner:</strong> Cryogenic Busbar Research</span>
+    <span class="bulletin-item"><strong>3rd Place:</strong> Orlando Magic Case Competition</span>
+    <span class="bulletin-item"><strong>Assistive CAD:</strong> Adapted Game Controllers</span>
+    <span class="bulletin-item"><strong>Data Analytics:</strong> Mastercard IGS AUC Challenge</span>
+  </div>
+  <span class="bulletin-desk">Tallahassee Desk</span>
+</div>
+
+<!-- ═══════════════════════════════════
+     TAB 1 — FRONT PAGE
+═══════════════════════════════════ -->
+<div id="pane-front" class="tab-pane active">
+
+  <!-- ═══ CINEMATIC FULL-BLEED HERO (Concept 3 + Amber) ═══ -->
+  <div class="concept3-hero" style="position:relative;min-height:max(520px, calc(100vh - 320px));overflow:hidden;background:#0D0D0D;">
+    <!-- Full-bleed photo -->
+    <img fetchpriority="high" decoding="async" src="img-01.jpg" alt="Malachi Nelson" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;">
+    
+    <!-- Multi-layer vignette -->
+    <div style="position:absolute;inset:0;background:
+      linear-gradient(to right, rgba(13,13,13,0.96) 0%, rgba(13,13,13,0.7) 38%, rgba(13,13,13,0.15) 60%, transparent 80%),
+      linear-gradient(to top, rgba(13,13,13,0.9) 0%, transparent 35%),
+      linear-gradient(to bottom, rgba(13,13,13,0.4) 0%, transparent 20%);"></div>
+    
+    <!-- Faint column rule -->
+    <div style="position:absolute;left:50%;top:10%;bottom:80px;width:1px;background:rgba(247,244,236,0.08);pointer-events:none;"></div>
+    
+    <!-- Corner detail -->
+    
+
+    <!-- Content layer -->
+    <div class="hero-copy" style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 72px;max-width:620px;z-index:3;">
+      <div style="font-family:'Inter',sans-serif;font-size:0.52rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:rgba(247,244,236,0.4);margin-bottom:16px;">Miramar, Florida — Mechanical Engineering Portfolio</div>
+      <div style="width:100%;height:1px;background:rgba(247,244,236,0.15);margin-bottom:16px;"></div>
+      <div style="font-family:'Inter',sans-serif;font-size:0.6rem;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;display:flex;align-items:center;gap:10px;">
+        <span style="width:28px;height:2px;background:var(--accent);display:inline-block;"></span>
+        ★ Engineering Portfolio · FAMU
+      </div>
+      <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.8rem,5.5vw,5rem);font-weight:900;line-height:0.95;letter-spacing:-0.025em;color:#F7F4EC;margin:0 0 20px 0;">Engineering<br>a <em style="color:var(--accent);font-style:normal;">Sustainable</em><br>Future.</h1>
+      <div style="width:52px;height:3px;background:var(--accent);margin-bottom:20px;"></div>
+      <p style="font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:1rem;color:rgba(247,244,236,0.6);line-height:1.72;max-width:430px;margin:0 0 30px 0;">"Mechanical engineering student pursuing zero-emission innovation, bioplastics research, and human-centered design."</p>
+      <button onclick="switchTab('community')" style="font-family:'Inter',sans-serif;font-size:0.6rem;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;background:var(--accent);color:#F7F4EC;padding:14px 36px;border:none;cursor:pointer;display:inline-block;align-self:flex-start;transition:opacity 0.2s;">Explore My Work →</button>
+    </div>
+
+    
+  </div>
+
+  <!-- Stats row removed per user request -->
+
+</div>
+
+<div id="pane-community" class="tab-pane">
+  <div class="section-wrap">
+    <div class="section-front rule-b" style="padding-bottom:20px;">
+      <div class="section-front-label">
+        <span class="section-num font-masthead">01</span>
+        <span class="kicker" style="color:var(--accent);">Section A · Campus &amp; Community Initiatives</span>
+      </div>
+      <h2 class="section-headline font-masthead">Community Service &amp; Mentorship</h2>
+      <p class="section-deck">Tallahassee, Florida &mdash; Organizations I am a part of and how I contribute to them.</p>
+    </div>
+  </div>
+
+  <!-- Collegiate 100 -->
+  <div class="article-card reveal">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-02.jpg" alt="Collegiate 100 FAMU Powerhouse Chapter members at a community service event." data-focus="1" style="--focus:72%">
+      <div class="card-caption">Collegiate 100 FAMU Powerhouse Chapter — community service event, Tallahassee, FL.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Campus Leadership · 100 Black Men Auxiliary · Feb 2026 – Present</span>
+      <h3 class="card-headline font-masthead">Collegiate 100 &mdash; FAMU Powerhouse Chapter</h3>
+      <hr class="card-rule">
+      <p><strong>The organization</strong>Collegiate 100 is the college-men's auxiliary of 100 Black Men of America, Inc., supporting students from high school into college through mentorship, civic engagement, and professional development.</p>
+      <p><strong>How I contribute</strong>On the Programs Committee since February 2026, I organize and run campus and community events across Tallahassee covering economic education, mental health awareness, health and wellness, and professional networking.</p>
+      
+      <div class="card-tags">
+        <span class="tag">Mentorship</span><span class="tag">Event Planning</span><span class="tag">Wellness</span><span class="tag">Economic Education</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">Programs Committee · Feb 2026 – Present &nbsp;·&nbsp; FAMU Powerhouse Chapter</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SFEPD -->
+  <div class="article-card flip reveal">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-03.jpg" alt="SFEPD student ambassador team at a financial literacy session.">
+      <div class="card-caption">SFEPD Student Ambassador Program — financial literacy session, FAMU campus.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Nonprofit Outreach · Financial Education · Aug 2025 – Present</span>
+      <h3 class="card-headline font-masthead">Society for Financial Education &amp; Professional Development</h3>
+      <hr class="card-rule">
+      <p><strong>The organization</strong>SFEPD is a national nonprofit, founded in 1998, teaching financial literacy and professional development in underserved communities. At FAMU it runs as a student ambassador initiative reaching campus and local schools.</p>
+      <p><strong>How I contribute</strong>As a student ambassador since August 2025, I prepare and lead financial literacy workshops covering budgeting frameworks, credit management, and capital fundamentals.</p>
+      
+      <div class="card-tags">
+        <span class="tag">Financial Literacy</span><span class="tag">Public Speaking</span><span class="tag">Leadership</span><span class="tag">Community Outreach</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">Ambassador Since Aug 2025 &nbsp;·&nbsp; FAMU Chapter</span>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- GRIP -->
+  <div class="article-card featured-lead flip reveal" data-badge="ASSISTIVE TECH">
+    <div class="card-visual">
+      <div class="photo-stack" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Hand Camp photos">
+        <img loading="lazy" decoding="async" class="ps-img is-active" src="img-04.jpg" alt="Hand Camp event photo 1">
+        <img loading="lazy" decoding="async" class="ps-img" src="img-05.jpg" alt="Hand Camp event photo 2">
+        <img loading="lazy" decoding="async" class="ps-img" src="img-06.jpg" alt="Hand Camp event photo 3">
+        <img loading="lazy" decoding="async" class="ps-img" src="img-07.jpg" alt="Hand Camp event photo 4">
+        <button class="ps-nav ps-prev" type="button" aria-label="Previous photo">&#8249;</button>
+        <button class="ps-nav ps-next" type="button" aria-label="Next photo">&#8250;</button>
+        <div class="ps-count"><span class="ps-count-now">1</span> / 4</div>
+        <div class="ps-dots" role="tablist"><button class="ps-dot is-active" type="button" role="tab" aria-label="Show photo 1 of 4"></button><button class="ps-dot" type="button" role="tab" aria-label="Show photo 2 of 4"></button><button class="ps-dot" type="button" role="tab" aria-label="Show photo 3 of 4"></button><button class="ps-dot" type="button" role="tab" aria-label="Show photo 4 of 4"></button></div>
+      </div>
+      <div class="card-caption">GRiP Hand Camp — children with upper-limb differences trying adaptive game controllers. FAMU-FSU Engineering.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Assistive Technology · Inclusive Gaming · Jan 2025 – Present</span>
+      <h3 class="card-headline font-masthead">Generational Relief in Prosthetics — Hand Camp</h3>
+      <hr class="card-rule">
+      <p><strong>Purpose of the project</strong>Collaborated with an interdisciplinary collegiate team through the FAMU-FSU GRiP club to design and 3D-print an adapted Nintendo Switch controller fixture so children with upper-limb differences and limited mobility can play video games independently. The work was presented at Hand Camp, an event where kids with limb differences try adaptive solutions.</p>
+      <p><strong>Software &amp; tools used</strong>Modeled in Tinkercad and SolidWorks. The adapter component was prepared for FDM 3D printing. The STL file for the Nintendo Switch adapter is available for download below (delivered as a ZIP archive).</p>
+      <p><strong>What I learned</strong>Designing for accessibility forced me to think beyond standard ergonomics and consider how small geometry changes have outsized impact on a child's independence and quality of life.</p>
+      <div class="card-tags">
+        <span class="tag">SolidWorks</span><span class="tag">Tinkercad</span><span class="tag">3D Printing</span><span class="tag">Assistive Tech</span><span class="tag">Inclusive Design</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">Nintendo Switch Adapter · Jan 2025 – Present</span>
+        <a class="btn-primary" href="Nintendo_Switch_Adapted_Controller_MNelson.zip" download="Nintendo_Switch_Adapted_Controller_MNelson.zip">Download STL (ZIP) ↓</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- ═══════════════════════════════════
+     TAB 3 — PROJECTS
+═══════════════════════════════════ -->
+<div id="pane-projects" class="tab-pane">
+  <div class="section-wrap">
+    <div class="section-front rule-b" style="padding-bottom:20px;">
+      <div class="section-front-label">
+        <span class="section-num font-masthead">02</span>
+        <span class="kicker" style="color:var(--accent);">Section B · SolidWorks, Fusion 360 &amp; Manufacturing</span>
+      </div>
+      <h2 class="section-headline font-masthead">Mechanical &amp; Assistive Projects</h2>
+      <p class="section-deck">Tallahassee, Florida &mdash; Purpose, software, and what was learned from each project.</p>
+    </div>
+  </div>
+
+  <!-- Stirling Engine -->
+  <div class="article-card stacked featured-lead reveal" data-badge="36-PART ASSEMBLY">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-08.jpg" alt="Stirling Engine AutoCAD Assembly — SolidWorks drawing by M. Nelson" style="width:100%;height:100%;object-fit:cover;">
+      <div class="card-caption" style="border-top:1px solid var(--rule);">Stirling Engine AutoCAD Assembly — SolidWorks drawing by M. Nelson, Sheet 4 of 4.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Stirling Engine CAD Assembly · SolidWorks · Sept 2026</span>
+      <h3 class="card-headline font-masthead">Stirling Engine AutoCAD Assembly</h3>
+      <hr class="card-rule">
+      <p><strong>Purpose of the project</strong>Designed for advanced coursework to model a fully functional external-combustion thermodynamic heat engine capable of converting thermal gradients into mechanical shaft work using a power piston, displacer piston, flywheel, crank web, and burner system.</p>
+      <p><strong>Software used</strong>Designed entirely in SolidWorks with complete dimensioned multi-sheet drawing files (DWG SE-A-001) and a 36-item Bill of Materials specifying every component, from the baseplate and NPT fitting to the E-clip and dowel pins. Tolerances specified to ±0.001 inches.</p>
+      <p><strong>What I learned</strong>Built my 3D modeling and CAD foundation hands-on — starting with geometric sketch constraints and GD&amp;T tolerances before integrating multi-component linkages, bearings, flywheels, and piston-cylinder mates without mechanical interference.</p>
+      <div class="card-tags">
+        <span class="tag">SolidWorks</span><span class="tag">Assembly Design</span><span class="tag">Engineering Drawing</span><span class="tag">GD&amp;T</span><span class="tag">Bill of Materials</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">36-Component Assembly &nbsp;·&nbsp; Sept 2026</span>
+        <a class="btn-primary" href="Stirling_Engine_Assembly_MNelson.pdf" download="Stirling_Engine_Assembly_MNelson.pdf">Download Stirling Engine PDF ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Access Aequity -->
+  <div class="article-card stacked reveal" data-badge="LIVE APP">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-09.jpg" alt="Access Aequity web application — connecting communities with government programs and local resources." style="width:100%;height:auto;object-fit:cover;max-height:500px;">
+      <div class="card-caption" style="border-top:1px solid var(--rule);">Access Aequity — a web platform connecting underserved communities to government assistance programs.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Web Application · Full-Stack Development · 2026</span>
+      <h3 class="card-headline font-masthead">Access Aequity &mdash; Community Resource Platform</h3>
+      <hr class="card-rule">
+      <p><strong>What it does</strong> Access Aequity is a web application that helps people find government programs, community resources, and local assistance in minutes. The platform uses smart matching to connect users with programs that fit their specific situation and needs — covering everything from housing and healthcare to food assistance and education grants.</p>
+      <p><strong>How it works</strong> Users answer a few questions about their circumstances, and the platform matches them with relevant programs from a database of 2,500+ resources. The interface was designed with accessibility and simplicity as the top priorities — no jargon, no complicated forms, step-by-step guidance through every application process.</p>
+      <p><strong>Impact</strong> Built to serve 50,000+ people, Access Aequity addresses the gap between available government resources and the communities that need them most. Many assistance programs go underutilized because people don't know they exist or find the application process too complex. This platform removes both barriers.</p>
+      <div class="byline-block" style="border-top:1px solid var(--rule);padding-top:10px;margin-top:16px;">
+        <span style="font-weight:700;color:var(--ink);">Malachi Nelson</span>
+        <span style="color:var(--rule-dark);opacity:0.5;"> · </span>
+        <span>Full-Stack Developer · 2026</span>
+      </div>
+      <div style="margin-top:12px;display:flex;flex-wrap:wrap;gap:6px;">
+        <span class="tag-chip">Web Development</span>
+        <span class="tag-chip">UI/UX Design</span>
+        <span class="tag-chip">Social Impact</span>
+        <span class="tag-chip">Community Resources</span>
+      </div>
+      <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--rule);">
+        <a href="https://support-finder-ai.lovable.app" target="_blank" rel="noopener" class="view-app-btn">View App &#8599;</a>
+        <span style="font-family:'Inter',sans-serif;font-size:0.58rem;color:var(--pencil);letter-spacing:0.08em;margin-left:14px;">support-finder-ai.lovable.app</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- ═══════════════════════════════════
+     TAB 4 — COMPETITIONS
+═══════════════════════════════════ -->
+<div id="pane-competitions" class="tab-pane">
+  <div class="section-wrap">
+    <div class="section-front rule-b" style="padding-bottom:20px;">
+      <div class="section-front-label">
+        <span class="section-num font-masthead">03</span>
+        <span class="kicker" style="color:var(--accent);">Section C · Team Challenges &amp; Case Studies</span>
+      </div>
+      <h2 class="section-headline font-masthead">Competitions &amp; Case Studies</h2>
+      <p class="section-deck">Tallahassee &amp; Atlanta &mdash; The main question, how the team solved it, and the concept behind each solution.</p>
+    </div>
+  </div>
+
+  <!-- Eli Lilly -->
+  <div class="article-card featured-lead reveal" data-badge="1ST PLACE">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-10.jpg" alt="Dr. Q4AI team holding certificates at the FAMU Lilly Hackathon." data-focus="1" style="--focus:58%">
+      <div class="card-caption">Dr. Q4AI team — 1st Place, FAMU + Eli Lilly Hackathon, February 2025. Certificate ceremony, Florida A&amp;M University.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Health Equity · AI · Feb 2025</span>
+      <h3 class="card-headline font-masthead">FAMU + Eli Lilly Hackathon &mdash; Dr. Q4AI Mental Health Assistant</h3>
+      <span class="card-badge">1st Place 🏆</span>
+      <p><strong>Main question</strong>How can AI provide a judgment-free first step toward mental health support, especially in communities facing barriers to culturally competent care?</p>
+      <p><strong>How we solved it</strong>I collaborated with a team of seven to build an AI mental health assistant MVP in under 24 hours. Dr. Q4AI uses the OpenAI API as a virtual therapist and a search API to surface nearby therapists. I delivered the final pitch to industry judges.</p>
+      <p><strong>Our concept</strong>The name Dr. Q draws on the quail as a symbol of unity and community harmony. The platform is designed as a safe, approachable starting point that connects people to real professional care, with HIPAA-inspired end-to-end encryption.</p>
+      <div class="card-tags">
+        <span class="tag">OpenAI API</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">Google Search API</span><span class="tag">HIPAA Design</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">Feb 2025 &nbsp;·&nbsp; Malachi Nelson, Nevaeh Green, Rodney Whitney, Sariah Davis, Brian Marshall, Cassandra White, Zariah Reed</span>
+        <a class="btn-primary" href="Dr_Q4AI_Eli_Lilly_Deck.pdf" download="Dr_Q4AI_Eli_Lilly_Deck.pdf">Download Eli Lilly Deck ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mastercard -->
+  <div class="article-card flip reveal">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-11.jpg" alt="2026 Mastercard x AUC Data Challenge infographic showing IGS scores.">
+      <div class="card-caption">2026 Mastercard × AUC Data Challenge — Inclusive Growth Score analysis. Glendale Tract (IGS: 37), Maricopa County (IGS: 47.3), Arizona Statewide (IGS: 49.5) vs. National Median of 50.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Data Analytics · Inclusive Growth · 2026</span>
+      <h3 class="card-headline font-masthead">2026 Mastercard × AUC Data Challenge &mdash; Growth Without Inclusion</h3>
+      <hr class="card-rule">
+      <p><strong>Main question</strong>Why do some communities show economic growth but still lag severely on inclusive prosperity, and what are the structural root causes?</p>
+      <p><strong>How we solved it</strong>As Team C# The Number Crunchers, we analyzed Mastercard's Inclusive Growth Score data across three scales — a Glendale, AZ census tract (IGS: 37), Maricopa County (IGS: 47.3), and Arizona Statewide (IGS: 49.5) — tracking 2017 to 2025. We identified four root causes: a hollow economy, health and equity gaps, a growth vs. inclusion gap, and AI data center strain on local infrastructure.</p>
+      <p><strong>Our concept</strong>Use layered geographic analysis to show that growth numbers at the state level mask severe underperformance at the community level, and point to the specific metrics that need investment.</p>
+      <div class="card-tags">
+        <span class="tag">Data Analysis</span><span class="tag">Mastercard IGS</span><span class="tag">Geographic Analysis</span><span class="tag">Economic Equity</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">2026 &nbsp;·&nbsp; Team: C# The Number Crunchers</span>
+        <a class="btn-primary" href="Mastercard_IGS_Analysis_MNelson.pdf" download="Mastercard_IGS_Analysis_MNelson.pdf">Download Mastercard Report ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Access Aequity -->
+  <div class="article-card reveal">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-12.jpg" alt="Access Aequity presentation cover slide.">
+      <div class="card-caption">Access Aequity — InternXL AI Innovation Challenge. Afrotech Hackathon, 2025. Built with Lovable.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Social Impact · AI Matching · Afrotech Hackathon · 2025</span>
+      <h3 class="card-headline font-masthead">Access Aequity &mdash; InternXL AI Innovation Challenge</h3>
+      <hr class="card-rule">
+      <p><strong>Main question</strong>Millions facing hardship don't know where to find help. How do we connect them to aid programs and jobs they actually qualify for?</p>
+      <p><strong>The competition</strong>Built in Lovable and pitched at the InternXL AI Innovation Challenge during Afrotech. The case rested on one statistic: 59% of eligible adults did not participate in SNAP in 2022 &mdash; we targeted laid-off workers and single parents who qualify for support but cannot navigate finding it.</p>
+      
+      <div class="card-tags">
+        <span class="tag">Lovable</span><span class="tag">AI Matching</span><span class="tag">UX/UI</span><span class="tag">Social Impact</span><span class="tag">Financial Assistance</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">2025 &nbsp;·&nbsp; Afrotech Hackathon</span>
+        <div class="btn-group">
+          <a class="btn-primary" href="https://support-finder-ai.lovable.app" target="_blank" rel="noopener">View Live App ↗</a>
+          <a class="btn-secondary" href="Access_Aequity_Presentation.pdf" download="Access_Aequity_Presentation.pdf">Download Presentation ↓</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Orlando Magic -->
+  <div class="article-card flip reveal" data-badge="3RD PLACE">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-13.jpg" alt="M.A.G.E. Program presentation cover slide for the Orlando Magic Blackstone Innovation Challenge.">
+      <div class="card-caption">M.A.G.E. Program — Orlando Magic Blackstone Innovation Challenge. 3rd Place, September 2025.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">Business Strategy · Fan Engagement · Sept 2025</span>
+      <h3 class="card-headline font-masthead">Orlando Magic Blackstone Innovation Challenge &mdash; M.A.G.E. Program</h3>
+      <span class="card-badge">3rd Place 🥉</span>
+      <p><strong>Main question</strong>Most Orlando Magic fan engagement happens only on game days, leaving international fans underserved. How can the team build global loyalty and new revenue year-round?</p>
+      <p><strong>How we solved it</strong>My team (Nevaeh Green, Momodou Njie, Donnovan Hyman, and I) developed M.A.G.E. — Magic Activities &amp; Global Experiences — a three-tier fan membership (Basic, Plus, Elite) with exclusive digital content, global experiences, and a #MonthofMagic campaign. Projected $14M–$20M in annual revenue.</p>
+      <p><strong>Our concept</strong>Give international fans exclusive access and a continuous sense of belonging so they feel connected to the team beyond game days through content, challenges, and real-world experiences.</p>
+      <div class="card-tags">
+        <span class="tag">Business Strategy</span><span class="tag">Revenue Modeling</span><span class="tag">Fan Engagement</span><span class="tag">International Markets</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">Sept 2025 &nbsp;·&nbsp; Blackstone Innovation Challenge</span>
+        <a class="btn-primary" href="MAGE_Program_Deck.pdf" download="MAGE_Program_Deck.pdf">Download M.A.G.E. Deck ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lucy Moten -->
+  <div class="article-card reveal">
+    <div class="card-visual">
+      <img loading="lazy" decoding="async" src="img-14.jpg" alt="RISE winning design layout — overhead view of the redesigned freshman study space.">
+      <div class="card-caption">RISE (Resources for Innovation, Study &amp; Engagement) — winning design. FAMU Study Abroad Case Study, Lucy Moten Fellowship, May 2025.</div>
+    </div>
+    <div class="card-body">
+      <span class="card-kicker">User-Centered Design · Project Management · May 2025</span>
+      <h3 class="card-headline font-masthead">FAMU Study Abroad Case Study &mdash; RISE Space Design</h3>
+      <hr class="card-rule">
+      <p><strong>Main question</strong>How can FAMU redesign a physical space for freshmen to learn, collaborate, and grow, boosting second-year retention and promoting accountability?</p>
+      <p><strong>What I did</strong>As project manager on a five-person team, I defined user needs and success metrics — a 5–10% annual retention increase and a 30% rise in engineering graduation rates — then ran a decision-matrix evaluation across four concepts. RISE scored highest: flexible study and tutoring areas, a mentoring table, computer stations, and private meeting rooms. Budget: $12,795.</p>
+      
+      <div class="card-tags">
+        <span class="tag">User-Centered Design</span><span class="tag">Project Management</span><span class="tag">Space Design</span><span class="tag">Engineering Design Process</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">May 2025 &nbsp;·&nbsp; Project Manager &nbsp;·&nbsp; EESI Lucy Moten Fellowship</span>
+        <a class="btn-primary" href="Lucy_Moten_RISE_Case_Study.pdf" download="Lucy_Moten_RISE_Case_Study.pdf">Download Full Case Study ↓</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     TAB 5 — RESEARCH
+═══════════════════════════════════ -->
+<div id="pane-research" class="tab-pane">
+  <div class="section-wrap">
+    <div class="section-front rule-b" style="padding-bottom:20px;">
+      <div class="section-front-label">
+        <span class="section-num font-masthead">04</span>
+        <span class="kicker" style="color:var(--accent);">Section D · Zero-Emission Aviation &amp; High Voltage Testing</span>
+      </div>
+      <h2 class="section-headline font-masthead">Research</h2>
+      <p class="section-deck">Tallahassee, Florida &mdash; Undergraduate research in support of NASA's zero-emission aviation initiative.</p>
+    </div>
+  </div>
+
+  <div class="article-card featured-lead reveal" data-badge="NASA PARTNERED">
+    <div class="card-visual" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;grid-column:1/-1;">
+      <img loading="lazy" decoding="async" src="img-15.jpg" alt="Spring 2026 NASA IZEA Poster." style="cursor:pointer" id="nasa26img">
+      <img loading="lazy" decoding="async" src="img-16.jpg" alt="2025 NASA IZEA Poster." style="cursor:pointer" id="nasa25img">
+    </div>
+    <div class="card-body" style="grid-column:1/-1;border-top:1px solid var(--rule);">
+      <span class="card-kicker">Zero-Emission Aviation · High Voltage Testing · Sept 2025 – Present</span>
+      <h3 class="card-headline font-masthead">NASA IZEA &mdash; Partial Discharge in Electric Aircraft Power Systems</h3>
+      <div style="font-family:'Inter',sans-serif;font-size:0.63rem;font-weight:600;letter-spacing:0.08em;color:var(--pencil);font-style:italic;margin-bottom:14px;">By Malachi Nelson, Jacob Porche, Wren King, Wade Solomon, Brandon Moody</div>
+      <hr class="card-rule">
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;">
+        <p><strong>Purpose</strong>The NASA IZEA project supports zero-emission aviation by studying how high-voltage insulation behaves in electric aircraft power systems. Reliable insulation is critical for safe high-voltage components in next-generation electric aircraft.</p>
+        <p><strong>What we did</strong>We wrapped copper tubes and litz wire samples in insulation, connecting them to high voltage and ground in multiple configurations. Voltage was raised in 100V steps and we recorded the PDIV and PDEV. I designed experimental setups and test schematics for routing high currents up to 4kA through cryogenic superconducting busbar systems.</p>
+        <p><strong>What I learned</strong>Working on a NASA-partnered project exposed me to precision lab instrumentation, high-voltage safety protocols, and the engineering challenge of making electric aviation viable at scale. It showed me how fundamental materials science — the dielectric properties of insulation — determines whether a technology can fly.</p>
+      </div>
+      <div class="card-tags">
+        <span class="tag">High Voltage Testing</span><span class="tag">Cryogenics</span><span class="tag">Zero-Emission Aviation</span><span class="tag">Litz Wire</span><span class="tag">Superconducting Systems</span><span class="tag">NASA</span>
+      </div>
+      <div class="card-footer">
+        <span class="card-byline">Sept 2025 – Present &nbsp;·&nbsp; Undergraduate Researcher</span>
+        <div class="btn-group">
+          <a class="btn-primary" href="NASA_IZEA_Poster_Spring2026.pdf" download="NASA_IZEA_Poster_Spring2026.pdf">Download 2026 Poster ↓</a>
+          <a class="btn-secondary" href="NASA_IZEA_Poster_2025.pdf" download="NASA_IZEA_Poster_2025.pdf">Download 2025 Poster ↓</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     TAB 6 — ABOUT ME
+═══════════════════════════════════ -->
+<div id="pane-about" class="tab-pane">
+  <div class="section-wrap">
+    <div class="section-front rule-b" style="padding-bottom:20px;">
+      <div class="section-front-label">
+        <span class="section-num font-masthead">05</span>
+        <span class="kicker" style="color:var(--accent);">Section E · Personal Dossier</span>
+      </div>
+      <h2 class="section-headline font-masthead">About Me</h2>
+    </div>
+  </div>
+  <div class="about-layout reveal">
+    <!-- LEFT: headshot + contact -->
+    <div class="about-left">
+      <img loading="lazy" decoding="async" class="about-headshot" src="img-17.jpg" alt="Malachi Nelson formal headshot.">
+      <div class="about-nameplate">
+        <h2 class="font-masthead">Malachi Nelson</h2>
+        <p>Mechanical Engineering Student</p>
+        <p>Florida A&amp;M University · Expected May 2028</p>
+        <p>Miramar, FL &nbsp;·&nbsp; GPA: 3.02</p>
+      </div>
+      <div class="about-contact" style="margin-top:4px;">
+        <a href="mailto:Malachinelson139@gmail.com">✉ Malachinelson139@gmail.com</a>
+        <a href="https://www.linkedin.com/in/malachi-nelson-5aa873210/" target="_blank" rel="noopener">↗ LinkedIn Profile</a>
+        <a href="tel:9548894211">☎ (954) 889-4211</a>
+      </div>
+      <!-- Organizations -->
+      <div style="border-top:1px solid var(--rule);padding-top:14px;">
+        <span class="kicker" style="display:block;margin-bottom:8px;">Organizations</span>
+        <div style="display:flex;flex-direction:column;gap:5px;">
+          <span style="font-size:0.8rem;color:var(--ink-muted);">EESI — Educating Engineering Students Innovatively</span>
+          <span style="font-size:0.8rem;color:var(--ink-muted);">FAMU-FSU National Society of Black Engineers</span>
+          <span style="font-size:0.8rem;color:var(--ink-muted);">Powerhouse Collegiate 100</span>
+          <span style="font-size:0.8rem;color:var(--ink-muted);">SFEPD Financial Ambassadors</span>
+          <span style="font-size:0.8rem;color:var(--ink-muted);">FAMU-FSU GRiP Club</span>
+        </div>
+      </div>
+    </div>
+    <!-- RIGHT: bio, timeline, skills, form -->
+    <div class="about-right">
+      <!-- Bio -->
+      <div class="about-bio">
+        <h3 class="font-masthead">The Story</h3>
+        <div class="about-dropcap">
+          <p>In 2nd grade, a five-second clip of Iron Man suiting up was all it took to jumpstart my infatuation with engineering. While my classmates were excited about The Avengers, I became obsessed, consuming every superhero and sci-fi franchise I could find, from Star Wars to Transformers. I didn't know it then, but I was falling in love with the idea that impossible things could be built.</p>
+          <p>In middle school, I discovered YouTubers like Mark Rober and The King of Random turning fiction into reality. I started gathering random objects around my house and tried to do the same, and that curiosity led me to STEM clubs, coding video games, and playing with electrical circuits.</p>
+          <p>Growing up in South Florida, I watched plastic pollution and fossil fuel use degrade beach shores, natural ecosystems, and air quality in real time. That awareness pushed me toward mechanical engineering, specifically mechatronics and materials science, where I discovered that engineering isn't just a way to create. It's a way to solve real-world problems.</p>
+          <p>Similar to the YouTubers and superheroes I admired growing up, I became a mechanical engineer to make a tangible impact. I aim to develop sustainable technologies that reduce plastic pollution and carbon emissions, and to be a role model for young minds, especially those who look like me, proving that STEM is for everyone.</p>
+        </div>
+      </div>
+      <!-- Experience -->
+      <div style="margin-bottom:28px;">
+        <h3 class="font-masthead" style="font-size:1.1rem;font-weight:700;padding-bottom:6px;border-bottom:1px solid var(--rule-dark);margin-bottom:16px;">Experience</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-role">Surgical Operations Manufacturing Engineer Intern</div>
+            <div class="timeline-org">Medtronic</div>
+            <div class="timeline-date">June 2026 – August 2026 (Completed)</div>
+            <div class="timeline-desc">Designed a custom CAD fixture for surgical robot assembly. Authored a unified step-by-step assembly guide for all 9 surgical instruments on the production line. Catalogued 1,000+ pre/post-assembly inspection photos for quality verification.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-role">AI Trainer</div>
+            <div class="timeline-org">Handshake AI Fellowship</div>
+            <div class="timeline-date">May 2026 – July 2026 (Completed)</div>
+            <div class="timeline-desc">Built and evaluated domain-specific prompts testing large language models on technical engineering topics. Reviewed LLM responses for accuracy, depth, and clarity across engineering and signal-processing subjects.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-role">Undergraduate Researcher</div>
+            <div class="timeline-org">NASA IZEA Project — FAMU-FSU Engineering</div>
+            <div class="timeline-date">September 2025 – Present</div>
+            <div class="timeline-desc">Researching superconducting cryogenic busbar systems for zero-emission aviation. Designing experimental setups and test schematics for routing high currents through cryostat environments.</div>
+          </div>
+        </div>
+      </div>
+      <!-- Skills -->
+      <div style="margin-bottom:28px;">
+        <h3 class="font-masthead" style="font-size:1.1rem;font-weight:700;padding-bottom:6px;border-bottom:1px solid var(--rule-dark);margin-bottom:16px;">Technical Skills</h3>
+        <div class="skill-group">
+          <span class="skill-group-label">CAD &amp; Manufacturing</span>
+          <div class="skills-grid">
+            <span class="tag">Fusion 360</span><span class="tag">AutoCAD</span><span class="tag">SolidWorks</span><span class="tag">Creo</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-group-label">Programming &amp; Web Development</span>
+          <div class="skills-grid">
+            <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C++</span><span class="tag">C#</span><span class="tag">Node.js</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Unity</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-group-label">Other</span>
+          <div class="skills-grid">
+            <span class="tag">AI/LLM Prompting</span><span class="tag">AR/VR/XR</span><span class="tag">Soldering</span><span class="tag">UX/UI Design</span>
+          </div>
+        </div>
+      </div>
+      <!-- Contact form -->
+      <div class="telegraph-desk" id="connect">
+        <h3 class="font-masthead">Telegraph Desk</h3>
+        <p class="deck" style="margin-bottom:16px;">Open to internships, research opportunities, and collaboration. Send a dispatch below.</p>
+        <form action="https://formspree.io/f/xaeoznbv" method="POST">
+          <div class="form-row">
+            <div class="form-group"><label for="f-name">Name</label><input id="f-name" type="text" name="name" required placeholder="Your name"></div>
+            <div class="form-group"><label for="f-email">Email</label><input id="f-email" type="email" name="email" required placeholder="your@email.com"></div>
+          </div>
+          <div class="form-group form-full" style="margin-bottom:12px;"><label for="f-subject">Subject</label><input id="f-subject" type="text" name="subject" placeholder="Internship inquiry, collaboration, etc."></div>
+          <div class="form-group form-full" style="margin-bottom:16px;"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required placeholder="Your message here..."></textarea></div>
+          <button type="submit" class="btn-primary" style="font-size:0.68rem;padding:10px 22px;">Send Dispatch ↗</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-col-title">Malachi Nelson</div>
+      <p style="color:rgba(247,244,236,0.55);font-size:0.82rem;line-height:1.7;max-width:260px;">
+        Mechanical Engineering student at Florida A&amp;M University, Class of 2028. 
+        Passionate about sustainable design, aerospace innovation, and human-centered engineering.
+      </p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <div class="footer-links">
+        <a href="#" onclick="switchTab('front');return false;">Front Page</a>
+        <a href="#" onclick="switchTab('community');return false;">Community Service</a>
+        <a href="#" onclick="switchTab('projects');return false;">Projects</a>
+        <a href="#" onclick="switchTab('competitions');return false;">Competitions &amp; Case Studies</a>
+        <a href="#" onclick="switchTab('research');return false;">Research</a>
+        <a href="#" onclick="switchTab('about');return false;">About Me</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Connect</div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/malachi-nelson-5aa873210/" target="_blank" rel="noopener">LinkedIn →</a>
+        <a href="mailto:Malachinelson139@gmail.com">Malachinelson139@gmail.com →</a>
+        <a href="https://www.famu.edu" target="_blank" rel="noopener">Florida A&amp;M University →</a>
+      </div>
+      <p style="color:rgba(247,244,236,0.35);font-size:0.6rem;margin-top:20px;letter-spacing:0.08em;">
+        Tallahassee, FL · Miramar, FL
+      </p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span style="font-family:'Playfair Display',serif;font-style:italic;font-size:0.85rem;color:rgba(247,244,236,0.5);">Malachi Nelson</span>
+    <span>Florida A&amp;M University · Mechanical Engineering · Class of 2028</span>
+    <span>© 2026 · malachionelson.com</span>
+  </div>
+</footer>
+
+
+<script>
+function switchTab(id) {
+  document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+  document.querySelectorAll('.tab-pane').forEach(function(p) { p.classList.remove('active'); });
+  document.getElementById('pane-' + id).classList.add('active');
+  var btns = document.querySelectorAll('.tab-btn');
+  var labels = {'front':'Front Page','community':'Community Service','projects':'Projects','competitions':'Competitions & Case Studies','research':'Research','about':'About Me'};
+  btns.forEach(function(b) {
+    if(b.textContent.trim().replace(/\u00a0/g,' ') === (labels[id]||'').trim() ||
+       b.getAttribute('onclick') === "switchTab('" + id + "')") {
+      b.classList.add('active');
+    }
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+  syncMobileNav(id);
+  // re-trigger reveals for newly visible pane
+  setTimeout(revealVisible, 50);
+}
+
+// Scroll reveal
+var io = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if(e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
+}, {threshold:0.08});
+
+function revealVisible() {
+  document.querySelectorAll('#pane-' + getCurrentTab() + ' .reveal').forEach(function(el) {
+    io.observe(el);
+  });
+}
+
+function getCurrentTab() {
+  var active = document.querySelector('.tab-pane.active');
+  return active ? active.id.replace('pane-','') : 'front';
+}
+
+document.querySelectorAll('.reveal').forEach(function(el) { io.observe(el); });
+
+
+function toggleMobileNav() {
+  var drawer = document.getElementById('mobileNav');
+  drawer.classList.toggle('open');
+}
+function closeMobileNav() {
+  var drawer = document.getElementById('mobileNav');
+  drawer.classList.remove('open');
+}
+// Sync mobile drawer active state with desktop
+var origSwitch = switchTab;
+function syncMobileNav(id) {
+  document.querySelectorAll('#mobileNav .tab-btn').forEach(function(b) {
+    b.classList.remove('active');
+    if(b.getAttribute('onclick') && b.getAttribute('onclick').includes("'" + id + "'")) {
+      b.classList.add('active');
+    }
+  });
+  var label = document.getElementById('mobileNavLabel');
+  if(label) {
+    var labels = {'front':'Front Page','community':'Community Service','projects':'Projects',
+      'competitions':'Competitions & Case Studies','research':'Research','about':'About Me'};
+    label.textContent = labels[id] || 'Sections';
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  var n26 = document.getElementById('nasa26img');
+  var n25 = document.getElementById('nasa25img');
+  function trigger(name){
+    var a = document.querySelector('a[download="'+name+'"]');
+    if(a) a.click();
+  }
+  if(n26) n26.addEventListener('click', function(){ trigger('NASA_IZEA_Poster_Spring2026.pdf'); });
+  if(n25) n25.addEventListener('click', function(){ trigger('NASA_IZEA_Poster_2025.pdf'); });
+});
+</script>
+<script>
+// ── SCROLL PROGRESS ──
+(function(){
+  var bar = document.getElementById('scroll-progress');
+  if(!bar) return;
+  window.addEventListener('scroll', function(){
+    var el = document.documentElement;
+    var scrolled = el.scrollTop || document.body.scrollTop;
+    var total = el.scrollHeight - el.clientHeight;
+    bar.style.width = (total > 0 ? (scrolled/total*100) : 0) + '%';
+  }, {passive:true});
+})();
+</script>
+
+<a class="float-cta" href="#" onclick="switchTab('front');setTimeout(function(){document.querySelector('.contact-form, #contact, form') && document.querySelector('.contact-form, #contact, form').scrollIntoView({behavior:'smooth'})},200);return false;">
+  Get in Touch
+</a>
+
+<script>
+/* ── DOWNLOADS ──────────────────────────────────────────────
+   On a normal website an <a download href="data:..."> just works.
+   Inside the Claude artifact viewer those are blocked, so route
+   through the downloads capability when it is present.          */
+(function(){
+  var _dl, _tried=false;
+  function getDl(){
+    if(_tried) return Promise.resolve(_dl);
+    _tried=true;
+    try{
+      if(window.claude && typeof window.claude.use==='function'){
+        return window.claude.use('downloads').then(function(d){_dl=d; return d;})
+                                            .catch(function(){_dl=null; return null;});
+      }
+    }catch(e){}
+    _dl=null;
+    return Promise.resolve(null);
+  }
+  function uriToBlob(uri){
+    var c=uri.indexOf(','), head=uri.slice(0,c), b64=uri.slice(c+1);
+    var mime=(head.match(/data:([^;]+)/)||[])[1]||'application/octet-stream';
+    var bin=atob(b64), arr=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++) arr[i]=bin.charCodeAt(i);
+    return new Blob([arr],{type:mime});
+  }
+  function toast(msg){
+    var t=document.createElement('div');
+    t.textContent=msg;
+    t.style.cssText='position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:99999;'+
+      'background:#141413;color:#F7F4EC;font-family:Inter,sans-serif;font-size:0.72rem;'+
+      'letter-spacing:0.06em;padding:12px 20px;box-shadow:0 8px 28px rgba(0,0,0,.35);';
+    document.body.appendChild(t);
+    setTimeout(function(){ t.remove(); },4200);
+  }
+  document.addEventListener('click', function(ev){
+    var el = ev.target;
+    if(!el || !el.closest) el = el && el.parentElement;
+    var a = el && el.closest ? el.closest('a[download]') : null;
+    if(!a) return;
+    var href=a.getAttribute('href')||'';
+    if(href.slice(0,5)!=='data:') return;
+    /* Plain browser (his own site): let the native download happen. */
+    if(!(window.claude && typeof window.claude.use==='function')) return;
+    ev.preventDefault();
+    var name=a.getAttribute('download')||'download';
+    getDl().then(function(d){
+      if(!d){ toast('Downloads are not available in this preview — open the published site to save this file.'); return; }
+      return d.save({filename:name, data:uriToBlob(href)});
+    }).catch(function(err){
+      var code=(err&&err.code)||'';
+      if(code==='declined') return;
+      toast('Could not save '+name+(code?' ('+code+')':'')+'.');
+    });
+  }, true);
+})();
+</script>
+
+
+<script>
+/* ── PHOTO STACK: click-through galleries ── */
+(function(){
+  function init(stack){
+    var imgs=[].slice.call(stack.querySelectorAll('.ps-img'));
+    if(imgs.length<2) return;
+    var dots=[].slice.call(stack.querySelectorAll('.ps-dot'));
+    var now=stack.querySelector('.ps-count-now');
+    var prev=stack.querySelector('.ps-prev'), next=stack.querySelector('.ps-next');
+    var i=0;
+    function show(n){
+      i=(n+imgs.length)%imgs.length;
+      imgs.forEach(function(im,k){ im.classList.toggle('is-active', k===i); });
+      dots.forEach(function(d,k){
+        d.classList.toggle('is-active', k===i);
+        d.setAttribute('aria-selected', k===i ? 'true' : 'false');
+      });
+      if(now) now.textContent = String(i+1);
+    }
+    if(next) next.addEventListener('click', function(e){ e.stopPropagation(); show(i+1); });
+    if(prev) prev.addEventListener('click', function(e){ e.stopPropagation(); show(i-1); });
+    dots.forEach(function(d,k){ d.addEventListener('click', function(e){ e.stopPropagation(); show(k); }); });
+    imgs.forEach(function(im){ im.addEventListener('click', function(e){ e.stopPropagation(); show(i+1); }); });
+    stack.addEventListener('keydown', function(e){
+      if(e.key==='ArrowRight'){ e.preventDefault(); show(i+1); }
+      else if(e.key==='ArrowLeft'){ e.preventDefault(); show(i-1); }
+    });
+    show(0);
+  }
+  function boot(){ document.querySelectorAll('.photo-stack').forEach(init); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
+
+
+<script>
+/* ── HASH ROUTING: deep links (#research), working back button ── */
+(function(){
+  var VALID=['front','community','projects','competitions','research','about'];
+  var original=window.switchTab;
+  if(typeof original!=='function') return;
+
+  // wrapper writes the hash; the hashchange handler calls the ORIGINAL,
+  // so there is no feedback loop between the two
+  window.switchTab=function(id){
+    original.apply(this, arguments);
+    if(VALID.indexOf(id)===-1) return;
+    var want = (id==='front') ? '' : '#'+id;
+    if(location.hash!==want){
+      if(want) location.hash=want;
+      else history.replaceState(null,'',location.pathname+location.search);
+    }
+  };
+
+  function fromHash(){
+    var id=(location.hash||'').replace(/^#/,'').toLowerCase();
+    if(VALID.indexOf(id)===-1) id='front';
+    original(id);
+    if(typeof syncMobileNav==='function'){ try{ syncMobileNav(id); }catch(e){} }
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange', fromHash);
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', fromHash);
+  else fromHash();
+})();
+</script>
+
+</body>
+</html>
